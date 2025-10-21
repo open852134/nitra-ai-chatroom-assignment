@@ -42,6 +42,7 @@ export default defineConfig((/* ctx */) => {
 
       vueRouterMode: 'hash', // available values: 'hash', 'history'
       // vueRouterBase,
+      publicPath: '/nitra-ai-chatroom-assignment/',
       // vueDevtools,
       // vueOptionsAPI: false,
 
